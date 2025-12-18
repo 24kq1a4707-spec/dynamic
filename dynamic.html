@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+       <tittle>Dynamic website Example</tittle>
+</head>
+ <body>
+
+        <h2>Dynamic website Example</h2>
+
+        <label>Enter your name:</label>
+        <input type="text" id="username">
+        <button onclick="showMessage()">Submit</button>
+
+        <p id="output"></p>
+
+        <script>
+            function showMessage() {
+                var name = document.getElementsById("username").value;
+                document.getElementsById("output").innerHTML =
+                  "Hello "+ name +"! Welcome to our dynamic website.";
+            }
+            </script>
+
+ </body>
+</html>
